@@ -3,7 +3,7 @@
   "short_name": "KGBone",
   "description": "2D 스켈레탈 애니메이션 에디터",
   "lang": "ko",
-  "id": "./",
+  "id": "/KGBone/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

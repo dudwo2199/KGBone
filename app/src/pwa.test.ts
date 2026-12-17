@@ -15,7 +15,9 @@ describe('설치형 웹 앱 구성', () => {
     expect(manifest.name).toBe('KGBone');
     expect(manifest.display).toBe('standalone');
     // GitHub Pages는 /KGBone/ 아래에 올라가므로 경로가 모두 상대여야 한다
-    for (const v of [manifest.start_url, manifest.scope, manifest.id]) expect(v).toBe('./');
+    for (const v of [manifest.start_url, manifest.scope]) expect(v).toBe('./');
+    // id는 설치한 앱을 구별하는 이름이라 배포 주소(GitHub Pages의 /KGBone/)에 고정한다
+    expect(manifest.id).toBe('/KGBone/');
     const sizes = manifest.icons.map((i: { sizes: string }) => i.sizes);
     expect(sizes).toEqual(expect.arrayContaining(['192x192', '512x512']));
     for (const icon of manifest.icons) {
