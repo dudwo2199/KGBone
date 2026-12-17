@@ -1,5 +1,5 @@
-커밋: b1a9531be5bc1222cc0352b5b6f0ec9b73c825ee
-시각(UTC): 2026-11-17 17:08:14
+커밋: 6798fa713be181b66f6bb78fee86b880c731783f
+시각(UTC): 2026-12-17 06:59:38
 결과: 성공
 실행 파일: 있음 (KGBone.exe)
 Rust 핵심 테스트(WASI): success
@@ -7,4 +7,4 @@ Rust 핵심 테스트(WASI): success
 앱 본체 단위 테스트: success
 실행 파일 빌드: success
 작업 상태: success
-실행 기록: https://github.com/dudwo2199/KGBone/actions/runs/44132700196
+실행 기록: https://github.com/dudwo2199/KGBone/actions/runs/49995959110
